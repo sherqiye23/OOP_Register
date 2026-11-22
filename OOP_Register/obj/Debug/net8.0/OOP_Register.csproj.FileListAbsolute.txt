@@ -1,0 +1,14 @@
+C:\Users\serqi\Desktop\OOP_Register\OOP_Register\obj\Debug\net8.0\OOP_Register.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\serqi\Desktop\OOP_Register\OOP_Register\obj\Debug\net8.0\OOP_Register.AssemblyInfoInputs.cache
+C:\Users\serqi\Desktop\OOP_Register\OOP_Register\obj\Debug\net8.0\OOP_Register.AssemblyInfo.cs
+C:\Users\serqi\Desktop\OOP_Register\OOP_Register\obj\Debug\net8.0\OOP_Register.csproj.CoreCompileInputs.cache
+C:\Users\serqi\Desktop\OOP_Register\OOP_Register\bin\Debug\net8.0\OOP_Register.exe
+C:\Users\serqi\Desktop\OOP_Register\OOP_Register\bin\Debug\net8.0\OOP_Register.deps.json
+C:\Users\serqi\Desktop\OOP_Register\OOP_Register\bin\Debug\net8.0\OOP_Register.runtimeconfig.json
+C:\Users\serqi\Desktop\OOP_Register\OOP_Register\bin\Debug\net8.0\OOP_Register.dll
+C:\Users\serqi\Desktop\OOP_Register\OOP_Register\bin\Debug\net8.0\OOP_Register.pdb
+C:\Users\serqi\Desktop\OOP_Register\OOP_Register\obj\Debug\net8.0\OOP_Register.dll
+C:\Users\serqi\Desktop\OOP_Register\OOP_Register\obj\Debug\net8.0\refint\OOP_Register.dll
+C:\Users\serqi\Desktop\OOP_Register\OOP_Register\obj\Debug\net8.0\OOP_Register.pdb
+C:\Users\serqi\Desktop\OOP_Register\OOP_Register\obj\Debug\net8.0\OOP_Register.genruntimeconfig.cache
+C:\Users\serqi\Desktop\OOP_Register\OOP_Register\obj\Debug\net8.0\ref\OOP_Register.dll
