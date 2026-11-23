@@ -12,3 +12,4 @@ C:\Users\serqi\Desktop\OOP_Register\OOP_Register\obj\Debug\net8.0\refint\OOP_Reg
 C:\Users\serqi\Desktop\OOP_Register\OOP_Register\obj\Debug\net8.0\OOP_Register.pdb
 C:\Users\serqi\Desktop\OOP_Register\OOP_Register\obj\Debug\net8.0\OOP_Register.genruntimeconfig.cache
 C:\Users\serqi\Desktop\OOP_Register\OOP_Register\obj\Debug\net8.0\ref\OOP_Register.dll
+C:\Users\serqi\Desktop\OOP_Register\OOP_Register\obj\Debug\net8.0\OOP_Register.sourcelink.json
