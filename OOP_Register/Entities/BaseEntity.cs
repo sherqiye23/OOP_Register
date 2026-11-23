@@ -17,11 +17,11 @@
         {
             Console.WriteLine($"Username: {username}, Email: {email}, Age: {age}, Created time: {CreatedAt}");
         }
-        //public void Update()
-        //{
 
-        //}
-        //public abstract void SayUserName();
-        //public virtual void ShowCreated() {};
+        public abstract string CalculateDiscount();
+        public virtual void UpdatePassword()
+        {
+            Console.WriteLine("Password update...");
+        }
     }
 }

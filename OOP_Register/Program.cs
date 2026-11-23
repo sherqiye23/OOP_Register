@@ -79,3 +79,5 @@ do
 } while (!newUser.IsValid);
 
 newUser.ShowInfo(newUser.UserName, newUser.Email, newUser.Age);
+Console.WriteLine(newUser.CalculateDiscount());
+newUser.UpdatePassword();

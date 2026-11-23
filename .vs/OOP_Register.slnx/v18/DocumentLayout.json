@@ -3,16 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\serqi\\Desktop\\OOP_Register\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{33FB8575-44AB-FFC6-ECD3-3A9C5E1F8B4F}|OOP_Register\\OOP_Register.csproj|c:\\users\\serqi\\desktop\\oop_register\\oop_register\\entities\\userclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{33FB8575-44AB-FFC6-ECD3-3A9C5E1F8B4F}|OOP_Register\\OOP_Register.csproj|solutionrelative:oop_register\\entities\\userclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{33FB8575-44AB-FFC6-ECD3-3A9C5E1F8B4F}|OOP_Register\\OOP_Register.csproj|c:\\users\\serqi\\desktop\\oop_register\\oop_register\\data\\mockdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33FB8575-44AB-FFC6-ECD3-3A9C5E1F8B4F}|OOP_Register\\OOP_Register.csproj|solutionrelative:oop_register\\data\\mockdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{33FB8575-44AB-FFC6-ECD3-3A9C5E1F8B4F}|OOP_Register\\OOP_Register.csproj|c:\\users\\serqi\\desktop\\oop_register\\oop_register\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{33FB8575-44AB-FFC6-ECD3-3A9C5E1F8B4F}|OOP_Register\\OOP_Register.csproj|solutionrelative:oop_register\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{33FB8575-44AB-FFC6-ECD3-3A9C5E1F8B4F}|OOP_Register\\OOP_Register.csproj|c:\\users\\serqi\\desktop\\oop_register\\oop_register\\data\\mockdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{33FB8575-44AB-FFC6-ECD3-3A9C5E1F8B4F}|OOP_Register\\OOP_Register.csproj|solutionrelative:oop_register\\data\\mockdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{33FB8575-44AB-FFC6-ECD3-3A9C5E1F8B4F}|OOP_Register\\OOP_Register.csproj|c:\\users\\serqi\\desktop\\oop_register\\oop_register\\entities\\userclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33FB8575-44AB-FFC6-ECD3-3A9C5E1F8B4F}|OOP_Register\\OOP_Register.csproj|solutionrelative:oop_register\\entities\\userclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33FB8575-44AB-FFC6-ECD3-3A9C5E1F8B4F}|OOP_Register\\OOP_Register.csproj|c:\\users\\serqi\\desktop\\oop_register\\oop_register\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33FB8575-44AB-FFC6-ECD3-3A9C5E1F8B4F}|OOP_Register\\OOP_Register.csproj|solutionrelative:oop_register\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,8 +26,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\serqi\\Desktop\\OOP_Register\\OOP_Register\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "OOP_Register\\Entities\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\serqi\\Desktop\\OOP_Register\\OOP_Register\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "OOP_Register\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwBcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T20:02:32.168Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
@@ -39,26 +56,26 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "UserClass.cs",
               "DocumentMoniker": "C:\\Users\\serqi\\Desktop\\OOP_Register\\OOP_Register\\Entities\\UserClass.cs",
               "RelativeDocumentMoniker": "OOP_Register\\Entities\\UserClass.cs",
               "ToolTip": "C:\\Users\\serqi\\Desktop\\OOP_Register\\OOP_Register\\Entities\\UserClass.cs",
               "RelativeToolTip": "OOP_Register\\Entities\\UserClass.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAYwAgAAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-23T18:48:31.135Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "MockData.cs",
               "DocumentMoniker": "C:\\Users\\serqi\\Desktop\\OOP_Register\\OOP_Register\\Data\\MockData.cs",
               "RelativeDocumentMoniker": "OOP_Register\\Data\\MockData.cs",
               "ToolTip": "C:\\Users\\serqi\\Desktop\\OOP_Register\\OOP_Register\\Data\\MockData.cs",
               "RelativeToolTip": "OOP_Register\\Data\\MockData.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABkAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-23T18:45:24.568Z",
               "EditorCaption": ""

@@ -85,5 +85,46 @@
             Password = password;
             Age = age;
         }
+
+        public override string CalculateDiscount()
+        {
+            int discount;
+            if (Age < 18) discount = 20;
+            else if (Age <= 50) discount = 40;
+            else discount = 50;
+            return $"Yaşınız {Age} olduğu üçün siz {discount}% endirim qazanırsız.";
+        }
+
+        public override void UpdatePassword()
+        {
+            Console.Write("Köhnə şifrənizi daxil edin: ");
+            string oldPassword = Console.ReadLine();
+
+            if (oldPassword != Password)
+            {
+                Console.WriteLine("Köhnə şifrə yanlışdır");
+                return;
+            }
+            string newPassword;
+            do
+            {
+                Console.Write("Yeni şifrənizi daxil edin: ");
+                newPassword = Console.ReadLine();
+
+                if (newPassword.Length < 6 ||
+                    !newPassword.Any(x => x >= 'A' && x <= 'Z') ||
+                    !newPassword.Any(x => "!@#$%^&*".Contains(x)))
+                {
+                    Console.WriteLine("Password 6 simvoldan az olmamalidir, password daxilinde en azi 1 boyuk herf, 1 simvol olmalidir.");
+                }
+
+            } while (newPassword.Length < 6 ||
+                     !newPassword.Any(x => x >= 'A' && x <= 'Z') ||
+                     !newPassword.Any(x => "!@#$%^&*".Contains(x)));
+
+            Password = newPassword;
+
+            Console.WriteLine("Şifrəniz yeniləndi");
+        }
     }
 }
